@@ -243,6 +243,9 @@
   .w-2\/3 {
     width: calc(2 / 3 * 100%);
   }
+  .w-48 {
+    width: calc(var(--spacing) * 48);
+  }
   .w-full {
     width: 100%;
   }
@@ -502,6 +505,9 @@
     content: var(--tw-content);
   }
   @media (hover: hover) {
+    .hover\:bg-teal-600:hover {
+      background-color: var(--color-teal-600);
+    }
     .hover\:opacity-90:hover {
       opacity: 90%;
     }
@@ -509,6 +515,9 @@
   .focus\:outline-none:focus {
     --tw-outline-style: none;
     outline-style: none;
+  }
+  .active\:bg-teal-500:active {
+    background-color: var(--color-teal-500);
   }
   @media (width >= 40rem) {
     .sm\:block {
