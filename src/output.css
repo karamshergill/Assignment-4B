@@ -210,6 +210,15 @@
   .top-0 {
     top: 0px;
   }
+  .top-4 {
+    top: calc(var(--spacing) * 4);
+  }
+  .top-full {
+    top: 100%;
+  }
+  .left-0 {
+    left: 0px;
+  }
   .z-10 {
     z-index: 10;
   }
@@ -218,6 +227,9 @@
   }
   .my-12 {
     margin-block: calc(var(--spacing) * 12);
+  }
+  .-mt-0\.5 {
+    margin-top: calc(var(--spacing) * -0.5);
   }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
@@ -237,6 +249,12 @@
   .hidden {
     display: none;
   }
+  .h-1 {
+    height: var(--spacing);
+  }
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
   .min-h-screen {
     min-height: 100vh;
   }
@@ -245,6 +263,9 @@
   }
   .w-2\/3 {
     width: calc(2 / 3 * 100%);
+  }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
   }
   .w-48 {
     width: calc(var(--spacing) * 48);
@@ -310,6 +331,9 @@
   }
   .self-end {
     align-self: flex-end;
+  }
+  .rounded {
+    border-radius: 0.25rem;
   }
   .rounded-3xl {
     border-radius: var(--radius-3xl);
@@ -451,9 +475,27 @@
     content: var(--tw-content);
     left: 0px;
   }
+  .before\:h-1::before {
+    content: var(--tw-content);
+    height: var(--spacing);
+  }
+  .before\:w-8::before {
+    content: var(--tw-content);
+    width: calc(var(--spacing) * 8);
+  }
+  .before\:-translate-x-4::before {
+    content: var(--tw-content);
+    --tw-translate-x: calc(var(--spacing) * -4);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .before\:translate-x-2::before {
     content: var(--tw-content);
     --tw-translate-x: calc(var(--spacing) * 2);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .before\:-translate-y-3::before {
+    content: var(--tw-content);
+    --tw-translate-y: calc(var(--spacing) * -3);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .before\:translate-y-2::before {
@@ -464,6 +506,14 @@
   .before\:transform::before {
     content: var(--tw-content);
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+  }
+  .before\:rounded::before {
+    content: var(--tw-content);
+    border-radius: 0.25rem;
+  }
+  .before\:bg-white::before {
+    content: var(--tw-content);
+    background-color: var(--color-white);
   }
   .before\:font-serif::before {
     content: var(--tw-content);
@@ -482,6 +532,10 @@
     content: var(--tw-content);
     opacity: 25%;
   }
+  .before\:content-\[\'\'\]::before {
+    --tw-content: '';
+    content: var(--tw-content);
+  }
   .before\:content-\[\'\\201C\'\]::before {
     --tw-content: '\201C';
     content: var(--tw-content);
@@ -498,9 +552,22 @@
     content: var(--tw-content);
     bottom: calc(var(--spacing) * -20);
   }
+  .after\:h-1::after {
+    content: var(--tw-content);
+    height: var(--spacing);
+  }
+  .after\:w-8::after {
+    content: var(--tw-content);
+    width: calc(var(--spacing) * 8);
+  }
   .after\:-translate-x-2::after {
     content: var(--tw-content);
     --tw-translate-x: calc(var(--spacing) * -2);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .after\:-translate-x-4::after {
+    content: var(--tw-content);
+    --tw-translate-x: calc(var(--spacing) * -4);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .after\:-translate-y-2::after {
@@ -508,9 +575,22 @@
     --tw-translate-y: calc(var(--spacing) * -2);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
+  .after\:translate-y-3::after {
+    content: var(--tw-content);
+    --tw-translate-y: calc(var(--spacing) * 3);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .after\:transform::after {
     content: var(--tw-content);
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+  }
+  .after\:rounded::after {
+    content: var(--tw-content);
+    border-radius: 0.25rem;
+  }
+  .after\:bg-white::after {
+    content: var(--tw-content);
+    background-color: var(--color-white);
   }
   .after\:font-serif::after {
     content: var(--tw-content);
@@ -528,6 +608,10 @@
   .after\:opacity-25::after {
     content: var(--tw-content);
     opacity: 25%;
+  }
+  .after\:content-\[\'\'\]::after {
+    --tw-content: '';
+    content: var(--tw-content);
   }
   .after\:content-\[\'\\201D\'\]::after {
     --tw-content: '\201D';
