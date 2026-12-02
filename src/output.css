@@ -255,6 +255,9 @@
   .max-w-md {
     max-width: var(--container-md);
   }
+  .cursor-pointer {
+    cursor: pointer;
+  }
   .scroll-mt-16 {
     scroll-margin-top: calc(var(--spacing) * 16);
   }
@@ -564,8 +567,14 @@
     }
   }
   @media (width >= 48rem) {
+    .md\:block {
+      display: block;
+    }
     .md\:flex {
       display: flex;
+    }
+    .md\:hidden {
+      display: none;
     }
   }
   @media (prefers-color-scheme: dark) {
