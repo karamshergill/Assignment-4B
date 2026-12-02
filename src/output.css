@@ -258,6 +258,9 @@
   .max-w-md {
     max-width: var(--container-md);
   }
+  .origin-top {
+    transform-origin: top;
+  }
   .cursor-pointer {
     cursor: pointer;
   }
